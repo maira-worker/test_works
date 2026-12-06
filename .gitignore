@@ -1,0 +1,7 @@
+*.csv
+!input.example.csv
+__pycache__/
+*.py[cod]
+.vscode/
+.venv/
+venv/
